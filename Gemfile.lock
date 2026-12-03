@@ -149,7 +149,6 @@ GEM
     fast_gettext (4.3.0)
       prime
       racc
-    ffi (1.17.4)
     ffi (1.17.4-aarch64-linux-gnu)
     ffi (1.17.4-aarch64-linux-musl)
     ffi (1.17.4-arm-linux-gnu)
@@ -351,13 +350,8 @@ GEM
       coderay (~> 1.1)
       method_source (~> 1.0)
       reline (>= 0.6.0)
-<<<<<<< HEAD
     public_suffix (7.1.0)
     puma (8.1.4)
-=======
-    public_suffix (7.0.5)
-    puma (8.1.2)
->>>>>>> a5e49b5 (Bump puma from 8.0.2 to 8.1.2)
       nio4r (~> 2.0)
     pundit (2.5.2)
       activesupport (>= 3.0.0)
@@ -562,11 +556,7 @@ GEM
     thruster (0.1.28-arm64-darwin)
     thruster (0.1.28-x86_64-darwin)
     thruster (0.1.28-x86_64-linux)
-<<<<<<< HEAD
     tilt (2.10.0)
-=======
-    tilt (2.9.0)
->>>>>>> 8fedd1b (Bump thruster from 0.1.27 to 0.1.28)
     timeout (0.6.1)
     trilogy (2.13.3)
       bigdecimal
