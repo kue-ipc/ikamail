@@ -175,7 +175,10 @@ GEM
     globalid (1.5.0)
       activesupport (>= 6.1)
     guard (2.21.0)
+<<<<<<< HEAD
     guard (2.21.0)
+=======
+>>>>>>> 7160898 (bundle update)
       formatador (>= 0.2.4)
       listen (>= 2.7, < 4.0)
       logger (~> 1.6)
