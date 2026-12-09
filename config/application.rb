@@ -7,7 +7,7 @@ require "rails/all"
 Bundler.require(*Rails.groups)
 
 module Ikamail
-  VERSION = "1.0.17"
+  VERSION = "1.0.18"
 
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
