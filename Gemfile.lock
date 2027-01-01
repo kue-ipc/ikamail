@@ -425,7 +425,7 @@ GEM
       redis-client (= 0.31.0)
     redis-client (0.31.0)
       connection_pool
-    redis-namespace (1.11.0)
+    redis-namespace (2.0.1)
       redis (>= 4)
     regexp_parser (2.13.4)
     reline (0.8.0)
@@ -433,13 +433,13 @@ GEM
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
-    resque (3.2.0)
+    resque (3.3.2)
       base64 (~> 0.1)
       logger
       mono_logger (~> 1)
       multi_json (~> 1.0)
       redis (>= 4.0)
-      redis-namespace (~> 1.6)
+      redis-namespace (>= 1.8.2, < 3)
       sinatra (>= 2.0)
     resque-scheduler (5.1.1)
       base64 (~> 0.1)
@@ -830,11 +830,11 @@ CHECKSUMS
   rdoc (8.1.0) sha256=befc37880a5cfd36dcb176c748b5fd5ee39dd3536a75e81824e4972ce230f60a
   redis (6.1.1) sha256=dd9c591a518c21ba42aa8d275dc7068d25dc4a352911280a644ec2abd0ebe573
   redis-client (0.31.0) sha256=6820cb2a21e6795a823141f50fd25e655de2b8dc8ff833b43509a27b0263fd75
-  redis-namespace (1.11.0) sha256=e91a1aa2b2d888b6dea1d4ab8d39e1ae6fac3426161feb9d91dd5cca598a2239
+  redis-namespace (2.0.1) sha256=3ded745e5eb158269d205170b11de6018740da302520fefca7eced72fd476d7d
   regexp_parser (2.13.4) sha256=1d0547814f57e6f00946957bd0ca201bc42f42cfb08eee89df60998aedcd8a3b
   reline (0.8.0) sha256=20788797551cb692dfb7a6b7e2b7e4de8560f31ba96c13582b359c5851f59837
   responders (3.2.1) sha256=c2772970cbda654c0e772d852e5a851e82cd8e96f5fa958650861ba75b8ffa84
-  resque (3.2.0) sha256=0eb8bb50948f0f2847778e83fc3c23dff0b10acc0274e2398272c688fd9809b3
+  resque (3.3.2) sha256=87b89573818bca3af1e1f414784c5390d2c5af1ef95719f4b557d0c265dfe423
   resque-scheduler (5.1.1) sha256=bccf2fcf05315afe56a04b9b8d86f709a24ab4fe765f78513b35506a479342c6
   rexml (3.4.6) sha256=258473526af7df4e357fab235c778de0eec86c8914ca6e3ea494a72295c48a10
   rubocop (1.93.0) sha256=cb675628d17fe21dfab42f84848040ca2785c22ee4df41c888bfc404f3e74684
